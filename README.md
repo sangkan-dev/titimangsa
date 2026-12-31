@@ -134,10 +134,11 @@ edited manually.
 Automation output is review-required draft data under `data/drafts`. Automation
 must never write directly to verified source data or generated runtime data.
 
-Current MVP datasets:
+Current datasets:
 
 - Indonesia 2025
 - Indonesia 2026
+- Indonesia 2027
 
 ## Development
 
