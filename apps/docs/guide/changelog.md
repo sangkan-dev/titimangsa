@@ -2,7 +2,7 @@
 
 This page tracks public-facing documentation and API milestones.
 
-## 2026-12-31
+## v0.2.0 - 2026-12-31
 
 - Added the verified 2027 Indonesia holiday dataset (18 national holidays and 8
   collective leave days from SKB 3 Menteri Nomor 1205/2026, Nomor 3/2026, and
