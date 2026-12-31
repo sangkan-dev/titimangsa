@@ -59,10 +59,10 @@ collective leave changes, or metadata is corrected after release.
 
 ## Current Public Sources
 
-The 2025 and 2026 datasets reference public official sources from Kemenko PMK,
-Sekretariat Negara, and JDIH Kemnaker where applicable. Source metadata is
+The 2025, 2026, and 2027 datasets reference public official sources from Kemenko
+PMK, Sekretariat Negara, and JDIH Kemnaker where applicable. Source metadata is
 available through:
 
 ```sh
-curl "https://titimangsa.sangkan.dev/v1/sources?year=2026"
+curl "https://titimangsa.sangkan.dev/v1/sources?year=2027"
 ```

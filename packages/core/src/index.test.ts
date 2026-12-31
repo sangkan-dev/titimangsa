@@ -21,9 +21,15 @@ import {
 
 describe("dataset access", () => {
   it("loads available generated datasets", () => {
-    expect(getAvailableYears()).toEqual([2025, 2026]);
+    expect(getAvailableYears()).toEqual([2025, 2026, 2027]);
     expect(getDataset(2026)).toMatchObject({
       year: 2026,
+      countryCode: "ID",
+      revision: 1,
+      status: "verified",
+    });
+    expect(getDataset(2027)).toMatchObject({
+      year: 2027,
       countryCode: "ID",
       revision: 1,
       status: "verified",
@@ -88,6 +94,9 @@ describe("holiday lookup", () => {
     expect(getHolidays(2026, { includeCollectiveLeave: false })).toHaveLength(
       17,
     );
+    expect(getHolidays(2027)).toHaveLength(26);
+    expect(getHolidays(2027, { type: "national_holiday" })).toHaveLength(18);
+    expect(getHolidays(2027, { type: "collective_leave" })).toHaveLength(8);
   });
 
   it("checks a holiday date with collective leave enabled by default", () => {

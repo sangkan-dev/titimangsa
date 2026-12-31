@@ -1,5 +1,6 @@
 import id2025 from "../../../data/generated/id-2025.json" with { type: "json" };
 import id2026 from "../../../data/generated/id-2026.json" with { type: "json" };
+import id2027 from "../../../data/generated/id-2027.json" with { type: "json" };
 import { datasetNotFound, invalidType, invalidYear } from "./errors.js";
 import type {
   Dataset,
@@ -9,7 +10,11 @@ import type {
   Source,
 } from "./types.js";
 
-const datasets: Dataset[] = [id2025 as Dataset, id2026 as Dataset];
+const datasets: Dataset[] = [
+  id2025 as Dataset,
+  id2026 as Dataset,
+  id2027 as Dataset,
+];
 const datasetsByYear = new Map(
   datasets.map((dataset) => [dataset.year, dataset]),
 );

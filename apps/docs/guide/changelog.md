@@ -2,6 +2,15 @@
 
 This page tracks public-facing documentation and API milestones.
 
+## 2026-12-31
+
+- Added the verified 2027 Indonesia holiday dataset (18 national holidays and 8
+  collective leave days from SKB 3 Menteri Nomor 1205/2026, Nomor 3/2026, and
+  Nomor 2/2026).
+- Redesigned the documentation landing page with an interactive 12-month
+  calendar, long-weekend finder, and live workday calculator.
+- Added a dedicated `/kalender` view for browsing 2025–2027 holidays directly.
+
 ## v0.1.0 - 2026-06-08
 
 - Prepared the first MVP release candidate.

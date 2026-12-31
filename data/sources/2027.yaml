@@ -1,0 +1,201 @@
+year: 2027
+countryCode: ID
+revision: 1
+status: verified
+updatedAt: "2026-09-15"
+
+expected:
+  nationalHolidayCount: 18
+  collectiveLeaveCount: 8
+
+sources:
+  - id: skb-3-menteri-2027-kemenko-pmk
+    title: "SKB 3 Menteri Hari Libur Nasional dan Cuti Bersama Tahun 2027 (Nomor 1205 Tahun 2026, Nomor 3 Tahun 2026, Nomor 2 Tahun 2026)"
+    type: "SKB"
+    url: "https://www.kemenkopmk.go.id/sites/default/files/SKB%20Libur%20Nasional%20dan%20Cuti%20Bersama%20Tahun%202027.pdf"
+    publisher: "Kemenko PMK"
+    publishedAt: "2026-09-15"
+    official: true
+
+holidays:
+  - date: "2027-01-01"
+    localName: "Tahun Baru 2027 Masehi"
+    name: "New Year's Day 2027"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-01-05"
+    localName: "Isra Mikraj Nabi Muhammad SAW"
+    name: "Isra and Mi'raj of Prophet Muhammad"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-02-05"
+    localName: "Cuti Bersama Tahun Baru Imlek 2578 Kongzili"
+    name: "Collective Leave for Chinese New Year 2578 Kongzili"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-02-06"
+    localName: "Tahun Baru Imlek 2578 Kongzili"
+    name: "Chinese New Year 2578 Kongzili"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-08"
+    localName: "Hari Suci Nyepi Tahun Baru Saka 1949"
+    name: "Nyepi Saka New Year 1949"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-09"
+    localName: "Cuti Bersama Idulfitri 1448 Hijriah"
+    name: "Collective Leave for Eid al-Fitr 1448 H"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-10"
+    localName: "Idulfitri 1448 Hijriah"
+    name: "Eid al-Fitr 1448 H"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-11"
+    localName: "Idulfitri 1448 Hijriah"
+    name: "Eid al-Fitr 1448 H"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-12"
+    localName: "Cuti Bersama Idulfitri 1448 Hijriah"
+    name: "Collective Leave for Eid al-Fitr 1448 H"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-15"
+    localName: "Cuti Bersama Idulfitri 1448 Hijriah"
+    name: "Collective Leave for Eid al-Fitr 1448 H"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-25"
+    localName: "Cuti Bersama Wafat Yesus Kristus"
+    name: "Collective Leave for Good Friday"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-26"
+    localName: "Wafat Yesus Kristus"
+    name: "Good Friday"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-03-28"
+    localName: "Kebangkitan Yesus Kristus Paskah"
+    name: "Easter"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-01"
+    localName: "Hari Buruh Internasional"
+    name: "International Workers' Day"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-06"
+    localName: "Kenaikan Yesus Kristus"
+    name: "Ascension of Jesus Christ"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-17"
+    localName: "Iduladha 1448 Hijriah"
+    name: "Eid al-Adha 1448 H"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-18"
+    localName: "Cuti Bersama Iduladha 1448 Hijriah"
+    name: "Collective Leave for Eid al-Adha 1448 H"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-19"
+    localName: "Cuti Bersama Hari Raya Waisak 2571 BE"
+    name: "Collective Leave for Vesak Day 2571 BE"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-05-20"
+    localName: "Hari Raya Waisak 2571 BE"
+    name: "Vesak Day 2571 BE"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-06-01"
+    localName: "Hari Lahir Pancasila"
+    name: "Pancasila Day"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-06-06"
+    localName: "1 Muharam Tahun Baru Islam 1449 Hijriah"
+    name: "Islamic New Year 1449 H"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-08-15"
+    localName: "Maulid Nabi Muhammad SAW"
+    name: "Mawlid of Prophet Muhammad"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-08-17"
+    localName: "Proklamasi Kemerdekaan"
+    name: "Independence Day"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-12-24"
+    localName: "Cuti Bersama Kelahiran Yesus Kristus"
+    name: "Collective Leave for Christmas Day"
+    type: "collective_leave"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-12-25"
+    localName: "Kelahiran Yesus Kristus"
+    name: "Christmas Day"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk
+
+  - date: "2027-12-26"
+    localName: "Isra Mikraj Nabi Muhammad SAW"
+    name: "Isra and Mi'raj of Prophet Muhammad"
+    type: "national_holiday"
+    sourceIds:
+      - skb-3-menteri-2027-kemenko-pmk

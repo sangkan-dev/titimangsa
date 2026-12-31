@@ -49,6 +49,14 @@ describe("API MVP", () => {
       total: 28,
     });
     expect(json.data).toHaveLength(28);
+
+    const { json: json2027 } = await getJson("/v1/holidays?year=2027");
+
+    expect(json2027.meta).toMatchObject({
+      year: 2027,
+      total: 26,
+    });
+    expect(json2027.data).toHaveLength(26);
   });
 
   it("filters holidays by type", async () => {

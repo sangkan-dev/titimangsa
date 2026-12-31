@@ -32,7 +32,23 @@ export default defineConfig({
     },
   },
   head: [
-    ["meta", { name: "theme-color", content: "#3451b2" }],
+    ["meta", { name: "theme-color", content: "#0f766e" }],
+    ["link", { rel: "preconnect", href: "https://fonts.googleapis.com" }],
+    [
+      "link",
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossorigin: "",
+      },
+    ],
+    [
+      "link",
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      },
+    ],
     ["link", { rel: "sitemap", href: `${siteUrl}/sitemap.xml` }],
     [
       "meta",
@@ -103,14 +119,19 @@ export default defineConfig({
   themeConfig: {
     logo: "/logo.svg",
     nav: [
-      { text: "Guide", link: "/guide/getting-started" },
+      { text: "Kalender", link: "/kalender" },
+      { text: "Panduan", link: "/guide/getting-started" },
       { text: "API", link: "/guide/api-reference" },
-      { text: "Data", link: "/guide/data-sources" },
+      { text: "Sumber Data", link: "/guide/data-sources" },
       { text: "GitHub", link: "https://github.com/sangkan-dev/titimangsa" },
     ],
     sidebar: [
       {
-        text: "Guide",
+        text: "Kalender",
+        items: [{ text: "Kalender Libur 2025–2027", link: "/kalender" }],
+      },
+      {
+        text: "Panduan",
         items: [
           { text: "Getting Started", link: "/guide/getting-started" },
           { text: "API Reference", link: "/guide/api-reference" },
